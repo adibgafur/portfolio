@@ -29,7 +29,7 @@ Double-click `index.html` to open it in a browser. An internet connection is nee
 1. Create a **public** repository named exactly `adibgafur.github.io`.
 2. Upload `index.html` (and this `README.md`) to the `main` branch.
 3. Open **Settings → Pages**. Under **Build and deployment**, set **Source** to **Deploy from a branch**, choose **main** and **/ (root)**, then click **Save**.
-4. After about a minute the site is live at **https://adibgafur.github.io**.
+4. After about a minute the site is live at **https://adib.vercel.app**.
 
 Every time `index.html` is changed on `main`, the site updates automatically.
 
